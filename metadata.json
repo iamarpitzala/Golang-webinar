@@ -1,0 +1,6 @@
+{
+  "name": "Golang Deck",
+  "description": "A presentation deck on Golang vs Java, targeted at engineering leads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
